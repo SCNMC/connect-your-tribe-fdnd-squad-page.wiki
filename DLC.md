@@ -9,6 +9,7 @@ Feedback die ik heb gegeven:
 - Wat spannendere kleur voor de buttons
 
 ## Schetsen:
+https://github.com/SCNMC/connect-your-tribe-fdnd-squad-page/wiki/Schetsen
 
 ## ⚒️ Bouwen 
 Wij hebben de taken onderling verdeelt. Ik was verantwoordelijk voor de hero section van de pagina en de detailpage. De hero sectio bestaat uit een titel en een description. Daarnaast komt er een slider te staan die een impressie moet geven welke "NFT" te zien zijn op de pagina. De informatie die in de hero section staat komt niet uit de API maar is static. De detailpage komt wel uit de API. De foto en de beschrijving van de student is opgehaald uit de FDND tribe API. Ik heb zowel de hero section als de detailpage responsive gemaakt.
