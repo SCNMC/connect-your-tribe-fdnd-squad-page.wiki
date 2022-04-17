@@ -1,5 +1,5 @@
 ## 🔬 Analyseren
-Voor deze opdracht moesten wij een squadpage gaan maken. Het was de bedoeling dat de informatie die hier in komt staan afkomstig is vanuit een API. Wij hebben de opdracht geanalyseerd en samen besproken. Wij hebben als eerste de API bekeken zodat wij een goed idee konden krijgen welke informatie hier inzit. 
+Voor deze opdracht moesten wij een squadpage gaan maken. Het was de bedoeling dat de informatie die hier in komt staan afkomstig is vanuit een API. Wij hebben de opdracht geanalyseerd en samen besproken. Wij hebben als eerste de API bekeken zodat wij een goed idee konden krijgen welke informatie hier inzit. Dit was hetzelfde als de API voor het visitekaartje. Daarom hebben wij niet veel aandacht besteed aan deze fase en zijn we vrijwel gelijk begonnen aan de ontwerpfase.
 
 
 ## ✏️ Ontwerpen
